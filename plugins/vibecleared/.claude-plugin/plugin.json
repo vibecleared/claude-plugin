@@ -1,0 +1,27 @@
+{
+  "name": "vibecleared",
+  "version": "1.0.0",
+  "description": "Launch check of your live website with VibeCleared: scan, fix the findings in code, re-check. Free scans without a key; connect a paid report for evidence, fixes and re-checks.",
+  "author": {
+    "name": "VibeCleared",
+    "url": "https://vibecleared.com"
+  },
+  "homepage": "https://vibecleared.com/mcp",
+  "privacyPolicyUrl": "https://vibecleared.com/privacy",
+  "termsOfServiceUrl": "https://vibecleared.com/terms",
+  "icon": ".claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "launch",
+    "security",
+    "supabase",
+    "firebase",
+    "seo",
+    "accessibility",
+    "gdpr",
+    "ai-act",
+    "lovable",
+    "bolt",
+    "replit"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vibecleared": {
+      "type": "http",
+      "url": "https://vibecleared.com/mcp/oauth"
+    }
+  }
+}
